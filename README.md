@@ -1,41 +1,82 @@
+<p align="center">
+  <img src="docs/banner.png" width="100%" alt="ModelPass UI">
+</p>
+
+<p align="center">
+  <strong>简体中文</strong> &nbsp;·&nbsp; <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="docs/license-badge.svg" alt="Apache-2.0"></a>
+  <a href="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
+  <a href="package.json"><img src="docs/version.svg" alt="v0.2.0"></a>
+</p>
+
 # ModelPass UI
 
-面向中文产品网站、数字商品选购、账号和工作台的设计 Skill。用访客接下来要做的决定组织页面，配套 CSS 变量、交易状态表和浏览器验收用例。
+**给 Codex 和 Claude Code 的网页设计 Skill。** 从访客要做的选择出发，安排页面层级、交互状态和移动端布局。
 
-本项目采用 [Apache License 2.0](LICENSE)。[作者与来源](NOTICE) · [相对上游的修改](CHANGES.md)
+拿订阅页来说，年付折合每月 ¥30，今天实际要付 ¥360。ModelPass UI 把这两个数字放在各自该出现的位置，让人点下按钮前就能核对。
 
-![演示订阅页，可切换周期与深浅色](docs/preview.png)
+[**下载 ZIP**](https://github.com/Ada-Hubs/modelpass-ui/archive/refs/heads/main.zip)　·　[快速上手](#快速上手)　·　[查看 Skill](skills/modelpass-ui/SKILL.md)　·　[桌面预览](docs/preview.png)
 
-打开 [交互样例](skills/modelpass-ui/assets/starter.html) 可离线切换月付与年付、核对合计并预览订单。金额是演示数据。
+<p align="center">
+  <img src="docs/compare.png" alt="同一份交互样例。左侧选中月付，右侧切换到年付与深色模式。金额为演示数据。" width="100%">
+  <br><sub>同一份交互样例。左侧选中月付，右侧切换到年付与深色模式。金额为演示数据。</sub>
+</p>
 
-## 安装
+## 快速上手
 
-把 `skills/modelpass-ui` 整个文件夹复制到下表对应目录。复制后的入口应是 `…/skills/modelpass-ui/SKILL.md`。也可用 Node.js 22.14 以上版本，在项目根目录执行一条命令。
+解压 ZIP，在项目根目录打开终端。使用 Node.js 22.14 或更高版本，选择你正在使用的客户端执行一条命令。
 
-| 客户端 | 用户级目录 | 安装命令 |
+| 客户端 | 安装到当前用户 | 安装目录 |
 | --- | --- | --- |
-| [Codex](https://developers.openai.com/codex/skills/) | `~/.agents/skills/` | `node scripts/skill.mjs install codex` |
-| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `node scripts/skill.mjs install claude` |
+| [Codex](https://developers.openai.com/codex/skills/) | `node scripts/skill.mjs install codex` | `~/.agents/skills/modelpass-ui/` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `node scripts/skill.mjs install claude` | `~/.claude/skills/modelpass-ui/` |
 
-只在一个工程里使用时，在命令后追加已存在的工程路径。已存在同名目录时脚本会退出。请只选一种安装方式，避免同名 Skill 重复出现。仓库也包含 Claude Code 的本地插件和市场清单。
+也可把 [modelpass-ui](skills/modelpass-ui) 文件夹直接复制到对应的 `skills` 目录。只用一种安装方式。脚本遇到同名文件夹会退出，原有内容会保留。
 
-重新打开会话，试着输入下面这句。
+重新打开会话，试试这句提示词。
 
-> 用 $modelpass-ui 设计订阅目录。月付和年付并排显示，说明年付实收额与折算价格，再用手机宽度检查。把临时缺货的方案保留在列表里。
+> 用 $modelpass-ui 设计一个订阅页。月付 ¥39，年付 ¥360。展示年付折合月价和实际扣款额，切换周期时同步更新订单。保留售罄方案，并在 390 像素宽度下检查。
 
-把命令里的 `install` 换成 `status` 可检查安装，换成 `remove` 可将整个目录移出 skills，原文件会保存在同级配置目录里。项目级安装需传入相同路径。升级时可先移出旧版本，再安装新版本。
+## 从选购到核对订单
 
-## 二次开发
+在解压目录用浏览器打开 [starter.html](skills/modelpass-ui/assets/starter.html)，无需登录。切换周期，再点击「核对订单」。这个示例不会创建真实订单或扣款。
 
-- 从 [SKILL.md](skills/modelpass-ui/SKILL.md) 调整触发描述和页面分类。其余细节按需放在 references 下。
-- 在 [tokens.css](skills/modelpass-ui/assets/tokens.css) 修改视觉变量，再打开样例确认深浅色、金额换行和焦点样式。
-- `npm test` 不需要先安装依赖。自动检查插件清单、引用、安装冲突和备份。生成质量需结合[试题与验收表](skills/modelpass-ui/references/acceptance.md) 检查。
+| 访客关心的问题 | 设计处理 | 对应文件 |
+| --- | --- | --- |
+| 两个方案差多少钱？ | 年付旁边同时给出月均价和一年节省的金额。 | [交互样例](skills/modelpass-ui/assets/starter.html) |
+| 今天要付多少？ | 把本次合计放在按钮上方。订单预览沿用所选周期和金额。 | [交易状态](skills/modelpass-ui/references/flows.md) |
+| 手机或深色模式下还能看清吗？ | 用语义颜色和可见的选中标记表达状态，检查键盘焦点与换行。 | [样式变量](skills/modelpass-ui/assets/tokens.css) · [验收清单](skills/modelpass-ui/references/acceptance.md) |
 
+## 设计参考与评估
 
-## 参考与验收
+[中文手册](skills/modelpass-ui/references/zh-CN/method.md) 和 [English handbook](skills/modelpass-ui/references/en/method.md) 覆盖页面类型、组件、性能和常见反例。设计商品目录、账号页或工作台时，先从 [SKILL.md](skills/modelpass-ui/SKILL.md) 选择场景。
 
-0.2.0 收录了 [中文](skills/modelpass-ui/references/zh-CN/method.md) 和 [英文](skills/modelpass-ui/references/en/method.md) 的页面类型、组件、性能、方案反例、验收清单与样式变量。两组选材保留原作语境，ModelPass 默认使用自己的交互样例和交易规范。上游登录页、商店首页与条款页三套题保留在 [evals](skills/modelpass-ui/evals)。每个目录包含独立任务、预期结果与人工评分要点。测试脚本只核对评估材料完备性。
+[三套评估题](skills/modelpass-ui/evals) 包含登录页、商店首页和条款页。`npm test` 检查安装、备份、插件清单和评估文件完整性。生成页面的质量需要结合评分标准单独评审。
+
+<details>
+<summary>项目级安装、检查状态与卸载</summary>
+
+在命令末尾加上已存在的工程路径即可限定到一个项目。检查和卸载时传入相同路径。把 `codex` 换成 `claude` 可管理 Claude Code 安装。
+
+```sh
+node scripts/skill.mjs install codex ./my-project
+node scripts/skill.mjs status codex ./my-project
+node scripts/skill.mjs remove codex ./my-project
+```
+
+卸载时会把目录移到同级配置目录中备份。升级时先移出旧版本，再从新版本执行安装。仓库还提供 [Claude Code 插件清单](.claude-plugin/plugin.json) 和[本地市场清单](.claude-plugin/marketplace.json)。
+
+</details>
 
 ## 许可与来源
 
-Apache-2.0，见 [LICENSE](LICENSE)、[NOTICE](NOTICE) 和 [CHANGES.md](CHANGES.md)。基于 [suzhe-ui](https://github.com/suzhe-ai/suzhe-ui/tree/3ec71dac38d7d35eb5563e7cb427f0baafe7d551)，独立维护，与上游及厂商无隶属关系。
+本项目基于 [suzhe-ui](https://github.com/suzhe-ai/suzhe-ui/tree/3ec71dac38d7d35eb5563e7cb427f0baafe7d551) 独立开发，采用 [Apache License 2.0](LICENSE)。[原作者署名](NOTICE)和[修改记录](CHANGES.md)随源码提供。项目与上游及客户端厂商无隶属或背书关系。
+
+---
+
+<p align="center">
+  <a href="https://github.com/Ada-Hubs/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/Ada-Hubs/modelpass-codex">ModelPass for Codex</a>
+</p>

@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="docs/license-badge.svg" alt="Apache-2.0"></a>
-  <a href="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
+  <a href="https://github.com/ModelPass/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/ModelPass/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
   <a href="package.json"><img src="docs/version.svg" alt="v0.2.0"></a>
 </p>
 
@@ -18,7 +18,7 @@
 
 拿订阅页来说，年付折合每月 ¥30，今天实际要付 ¥360。ModelPass UI 把这两个数字放在各自该出现的位置，让人点下按钮前就能核对。
 
-[**下载 ZIP**](https://github.com/Ada-Hubs/modelpass-ui/archive/refs/heads/main.zip)　·　[快速上手](#快速上手)　·　[查看 Skill](skills/modelpass-ui/SKILL.md)　·　[桌面预览](docs/preview.png)
+[**下载 ZIP**](https://github.com/ModelPass/modelpass-ui/archive/refs/heads/main.zip)　·　[快速上手](#快速上手)　·　[查看 Skill](skills/modelpass-ui/SKILL.md)　·　[桌面预览](docs/preview.png)
 
 <p align="center">
   <img src="docs/compare.png" alt="同一份交互样例。左侧选中月付，右侧切换到年付与深色模式。金额为演示数据。" width="100%">
@@ -78,5 +78,5 @@ node scripts/skill.mjs remove codex ./my-project
 ---
 
 <p align="center">
-  <a href="https://github.com/Ada-Hubs/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/Ada-Hubs/modelpass-codex">ModelPass for Codex</a>
+  <a href="https://github.com/ModelPass/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/ModelPass/modelpass-codex">ModelPass for Codex</a>
 </p>

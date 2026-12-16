@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="docs/license-badge.svg" alt="Apache-2.0"></a>
-  <a href="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
+  <a href="https://github.com/ModelPass/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/ModelPass/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
   <a href="package.json"><img src="docs/version.svg" alt="v0.2.0"></a>
 </p>
 
@@ -18,7 +18,7 @@
 
 たとえば年払いの月額換算は 30 元でも、今日支払うのは 360 元です。サンプルでは、比較用の価格と決済額をそれぞれ必要な場所に表示します。
 
-[**ZIP をダウンロード**](https://github.com/Ada-Hubs/modelpass-ui/archive/refs/heads/main.zip)　·　[使い方](#使い方)　·　[スキルの内容](skills/modelpass-ui/SKILL.md)　·　[PC 版の表示](docs/preview.png)
+[**ZIP をダウンロード**](https://github.com/ModelPass/modelpass-ui/archive/refs/heads/main.zip)　·　[使い方](#使い方)　·　[スキルの内容](skills/modelpass-ui/SKILL.md)　·　[PC 版の表示](docs/preview.png)
 
 <p align="center">
   <img src="docs/compare.png" alt="同じサンプルの月払いと年払い。左はライトモード、右はダークモードです。金額はデモ用です。" width="100%">
@@ -60,5 +60,5 @@ ZIP を展開し、ルートディレクトリで使うクライアントに合�
 ---
 
 <p align="center">
-  <a href="https://github.com/Ada-Hubs/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/Ada-Hubs/modelpass-codex">ModelPass for Codex</a>
+  <a href="https://github.com/ModelPass/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/ModelPass/modelpass-codex">ModelPass for Codex</a>
 </p>

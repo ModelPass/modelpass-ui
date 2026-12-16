@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="docs/license-badge.svg" alt="Apache-2.0"></a>
-  <a href="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
+  <a href="https://github.com/ModelPass/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/ModelPass/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
   <a href="package.json"><img src="docs/version.svg" alt="v0.2.0"></a>
 </p>
 
@@ -18,7 +18,7 @@
 
 연간 요금제를 월 단위로 환산하면 30위안이지만 오늘 결제할 금액은 360위안입니다. 예제에서는 두 숫자를 각각 비교와 결제에 필요한 위치에 표시합니다.
 
-[**ZIP 다운로드**](https://github.com/Ada-Hubs/modelpass-ui/archive/refs/heads/main.zip)　·　[시작하기](#시작하기)　·　[스킬 보기](skills/modelpass-ui/SKILL.md)　·　[데스크톱 미리 보기](docs/preview.png)
+[**ZIP 다운로드**](https://github.com/ModelPass/modelpass-ui/archive/refs/heads/main.zip)　·　[시작하기](#시작하기)　·　[스킬 보기](skills/modelpass-ui/SKILL.md)　·　[데스크톱 미리 보기](docs/preview.png)
 
 <p align="center">
   <img src="docs/compare.png" alt="같은 예제에서 왼쪽은 월간 결제와 라이트 모드, 오른쪽은 연간 결제와 다크 모드입니다. 금액은 예시입니다." width="100%">
@@ -60,5 +60,5 @@ ZIP 파일을 풀고 최상위 폴더에서 사용할 클라이언트에 맞는 
 ---
 
 <p align="center">
-  <a href="https://github.com/Ada-Hubs/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/Ada-Hubs/modelpass-codex">ModelPass for Codex</a>
+  <a href="https://github.com/ModelPass/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/ModelPass/modelpass-codex">ModelPass for Codex</a>
 </p>

@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="docs/license-badge.svg" alt="Apache-2.0"></a>
-  <a href="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/Ada-Hubs/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
+  <a href="https://github.com/ModelPass/modelpass-ui/actions/workflows/check.yml"><img src="https://github.com/ModelPass/modelpass-ui/actions/workflows/check.yml/badge.svg?branch=main" alt="GitHub Actions"></a>
   <a href="package.json"><img src="docs/version.svg" alt="v0.2.0"></a>
 </p>
 
@@ -18,7 +18,7 @@
 
 An annual subscription might cost ¥30 per month on average. The checkout still needs to show the ¥360 due today. The included demo shows where each amount belongs.
 
-[**Download ZIP**](https://github.com/Ada-Hubs/modelpass-ui/archive/refs/heads/main.zip)　·　[Quick start](#quick-start)　·　[Read the skill](skills/modelpass-ui/SKILL.md)　·　[Desktop preview](docs/preview.png)
+[**Download ZIP**](https://github.com/ModelPass/modelpass-ui/archive/refs/heads/main.zip)　·　[Quick start](#quick-start)　·　[Read the skill](skills/modelpass-ui/SKILL.md)　·　[Desktop preview](docs/preview.png)
 
 <p align="center">
   <img src="docs/compare.png" alt="One interactive example. Monthly billing in light mode on the left, annual billing in dark mode on the right. Prices are illustrative." width="100%">
@@ -73,5 +73,5 @@ Based on [suzhe-ui](https://github.com/suzhe-ai/suzhe-ui/tree/3ec71dac38d7d35eb5
 ---
 
 <p align="center">
-  <a href="https://github.com/Ada-Hubs/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/Ada-Hubs/modelpass-codex">ModelPass for Codex</a>
+  <a href="https://github.com/ModelPass/modelpass-antigravity">ModelPass for Antigravity</a> &nbsp;·&nbsp; <a href="https://github.com/ModelPass/modelpass-codex">ModelPass for Codex</a>
 </p>

@@ -1,0 +1,75 @@
+/* ModelPass UI 0.2 • Scope this file with a data-mp-theme container. */
+[data-mp-theme] {
+  color-scheme: light;
+  --mp-paper: #ffffff;
+  --mp-bg: #f5f5f7;
+  --mp-ink: #1d1d1f;
+  --mp-muted: #5b5b60;
+  --mp-rule: #dedfe4;
+  --mp-blue: #0066cc;
+  --mp-tint: #e7f1ff;
+  --mp-positive: #047857;
+  --mp-negative: #b42318;
+  --mp-font:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI',
+    'Microsoft YaHei', sans-serif;
+  --mp-code: 'Cascadia Mono', ui-monospace, Consolas, monospace;
+  --mp-gutter: clamp(16px, 4vw, 56px);
+  --mp-radius: 16px;
+  --mp-h1: clamp(1.875rem, 4vw, 3.75rem);
+  font: 400 1rem/1.6 var(--mp-font);
+  color: var(--mp-ink);
+  background: var(--mp-bg);
+}
+[data-mp-theme='dark'] {
+  color-scheme: dark;
+  --mp-paper: #18191f;
+  --mp-bg: #0e0f13;
+  --mp-ink: #f5f5f7;
+  --mp-muted: #adb2be;
+  --mp-rule: #343742;
+  --mp-blue: #60a5fa;
+  --mp-tint: #172942;
+  --mp-positive: #53dbad;
+  --mp-negative: #ff928e;
+}
+[data-mp-theme] :where(*, *::before, *::after) {
+  box-sizing: border-box;
+}
+[data-mp-theme] :where(button, input, select, textarea) {
+  font: inherit;
+}
+[data-mp-theme] :focus-visible {
+  outline: 3px solid var(--mp-blue);
+  outline-offset: 3px;
+}
+[data-mp-theme] .mp-number {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+[data-mp-theme] .mp-link {
+  color: var(--mp-blue);
+  text-underline-offset: 4px;
+}
+[data-mp-theme] .mp-action {
+  min-height: 44px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 22px;
+  background: var(--mp-ink);
+  color: var(--mp-paper);
+  cursor: pointer;
+}
+[data-mp-theme] .mp-action:disabled {
+  color: var(--mp-muted);
+  background: var(--mp-bg);
+  cursor: default;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-mp-theme] .mp-action {
+    transition: transform 130ms ease-out;
+  }
+  [data-mp-theme] .mp-action:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+}

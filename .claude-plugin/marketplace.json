@@ -1,0 +1,13 @@
+{
+  "name": "modelpass-ui",
+  "owner": {
+    "name": "ModelPass"
+  },
+  "plugins": [
+    {
+      "name": "modelpass-ui",
+      "source": "./",
+      "description": "为中文网站和 Web 应用设计可交付的响应式界面，涵盖选购、交易反馈与工作台。"
+    }
+  ]
+}

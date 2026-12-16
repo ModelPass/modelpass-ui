@@ -1,0 +1,4 @@
+interface:
+  display_name: "ModelPass UI"
+  short_description: "设计与检查中文产品网站、交易流程和工作台的布局、状态及深浅色表现"
+  default_prompt: "用 $modelpass-ui 设计一个中文产品页，展示移动端布局并验证关键交互。"

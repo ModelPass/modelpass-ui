@@ -1,0 +1,13 @@
+{
+  "name": "modelpass-ui",
+  "version": "0.2.0",
+  "description": "Chinese web design skill with a responsive starter",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

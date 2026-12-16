@@ -1,0 +1,18 @@
+modelpass-ui 0.2.0
+Independent ModelPass derivative, 2026. Licensed under Apache-2.0.
+Reference: https://github.com/suzhe-ai/suzhe-ui/tree/3ec71dac38d7d35eb5563e7cb427f0baafe7d551
+Modified by ModelPass. See CHANGES.md for the scope of changes.
+All names and marks remain with their respective owners. No endorsement is implied.
+
+Upstream NOTICE follows.
+
+suzhe-ui
+Copyright 2026 Suzhe AI (https://suzhe.ai)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The names "Suzhe AI", "苏哲", "苏哲AI", "suzhe.ai" and the Suzhe AI logo are
+brand identifiers of Suzhe AI. They are not licensed under the Apache License
+(see Section 6 of the License). You may say that your work is based on
+suzhe-ui, but please do not present your product as made or endorsed by
+Suzhe AI.

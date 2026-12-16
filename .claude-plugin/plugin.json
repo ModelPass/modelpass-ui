@@ -1,0 +1,9 @@
+{
+  "name": "modelpass-ui",
+  "version": "0.2.0",
+  "description": "为中文网站和 Web 应用设计可交付的响应式界面，涵盖选购、交易反馈与工作台。",
+  "license": "Apache-2.0",
+  "experimental": {
+    "evals": "skills/modelpass-ui/evals"
+  }
+}
